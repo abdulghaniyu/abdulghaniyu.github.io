@@ -36,7 +36,8 @@ title: About
 <section class="block">
   <h2>Recent publications</h2>
   <ol class="pubs">
-    {% for pub in site.data.publications limit: 3 %}{% include pub.html pub=pub %}{% endfor %}
+    {% assign recent = site.data.publications | where: "recent", true | sort: "rank" %}
+    {% for pub in recent %}{% include pub.html pub=pub %}{% endfor %}
   </ol>
   <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications and talks</a></p>
 </section>

@@ -1,11 +1,5 @@
-# featured: true puts a project on the home page.
+# ongoing: true lists a project under Ongoing Projects on the Publications page.
 # To add a link, add a line under links with a label and url.
-- title: Digital health equity framework
-  status: Under review
-  featured: true
-  summary: A concept analysis and an integrated framework that defines digital health equity and shows how practice, research and policy can act on it.
-  tags: [Concept analysis, Framework, Policy]
-  links: []
 - title: The digital divide in cancer
   status: Published
   featured: true
@@ -15,17 +9,10 @@
     - label: Read the paper
       url: "https://doi.org/10.1007/s13187-026-02979-x"
 - title: Onboarding patients to a self-tracking platform
-  status:  Under review
+  status: Accepted, AMIA 2027 Amplify
   featured: true
   summary: Feasibility, usability and early engagement of a structured onboarding session for a medication and symptom self-tracking platform among patients with cancer.
   tags: [Feasibility study, Symptom management, mHealth]
-  links: []
-- title: Rural-urban differences in digital health use
-  status: In preparation
-  featured: true
-  ongoing: true
-  summary: How access to and use of digital health tools differ between rural and urban populations, and what that means for equity.
-  tags: [Secondary analysis, Rural health]
   links: []
 - title: Scoping review on equitable digital health in cancer care
   status:  Under review
@@ -44,10 +31,17 @@
   links:
     - label: Protocol
       url: "https://doi.org/10.2196/preprints.117842"
+- title: Digital health for immigrant adults across the cancer care continuum
+  status: Scoping review in progress
+  featured: false
+  ongoing: true
+  summary: A scoping review of digital health technologies and services designed for, tailored to, or examined among immigrant adults in the United States, from prevention through end of life. It is preliminary work for my dissertation.
+  tags: [Scoping review, Immigrant health, Dissertation]
+  links: []
 - title: BaoHope Foundation
   status: Ongoing
   featured: false
-  ongoing: true
+  ongoing: false
   summary: A volunteer-run initiative I co-founded in Tamale, Ghana, to raise cancer awareness, expand screening and support survivors.
   tags: [Community, Cancer screening]
   links: []

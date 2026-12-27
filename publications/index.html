@@ -5,7 +5,7 @@ title: Publications
 <h1 class="page-title">Publications</h1>
 <p class="lede">Articles, protocols and presentations. For an up-to-date list, see my <a href="{{ site.data.profile.links[0].url }}">ORCID record</a>.</p>
 
-{% assign sections = "Journal articles|Under review|Protocols and other works" | split: "|" %}
+{% assign sections = "Journal articles|Accepted (not yet published)|Under review|Protocols and other works" | split: "|" %}
 {% for s in sections %}
   {% assign items = site.data.publications | where: "section", s %}
   {% if items.size > 0 %}
