@@ -41,7 +41,9 @@
   ongoing: true
   summary: Co-design of an AI-enabled digital health platform to improve HIV care access and retention in Indonesia, with stakeholder and workflow analyses to guide rollout.
   tags: [Global health, Co-design, AI]
-  links: []
+  links:
+    - label: Protocol
+      url: "https://doi.org/10.2196/preprints.117842"
 - title: BaoHope Foundation
   status: Ongoing
   featured: false
@@ -49,3 +51,14 @@
   summary: A volunteer-run initiative I co-founded in Tamale, Ghana, to raise cancer awareness, expand screening and support survivors.
   tags: [Community, Cancer screening]
   links: []
+- title: Daily planner app
+  status: Released
+  featured: false
+  ongoing: false
+  summary: A free web planner for organizing the day and tracking time, built with HTML, CSS and JavaScript and used on phone and computer.
+  tags: [Web app, Productivity]
+  links:
+    - label: Open the app
+      url: "https://abdulghaniyu.github.io/planner/"
+    - label: Read the blog post
+      url: "/blog/daily-planner-app/"

@@ -1,6 +1,14 @@
 # section must be one of: Journal articles, Under review, Protocols and other works
 # Put ** around your own name to bold it. Newest first.
 - section: Journal articles
+  authors: "Darko, G., Nuako, E., Anokye, G. A., **Alidu, A.-G.**, Yar, D. D., Badii, V. S., & Dwumfour-Asare, B."
+  year: 2026
+  title: "Health belief model constructs as predictors of modern contraceptive use among reproductive-aged women in Ghana: A facility-based cross-sectional study"
+  venue: Health Science Reports
+  links:
+    - label: DOI
+      url: "https://doi.org/10.1002/hsr2.73562"
+- section: Journal articles
   authors: "Kantabanlang, Y., Ren, S., Hwang, M., Yang, R., **Alidu, A.-G.**, & Jiang, Y."
   year: 2026
   title: "Digital divide among U.S. adults with and without cancer: Prevalence and associated factors"
@@ -20,6 +28,14 @@
   authors: "**Alidu, A.-G.**, Abubakar, D., Silva, A. R., & Jiang, Y."
   title: "Equitable access to and engagement with digital health among patients with cancer: A scoping review of patient experience and needs"
   venue: PLOS Digital Health
+- section: Protocols and other works
+  authors: "Ladhania, R., **Alidu, A.-G.**, Smiley, H., Meutia, F., Wijaya, R., Pranata, A., Harapan, H., Ichsan, I., & Sharma, A."
+  year: 2026
+  title: "Community needs assessment to inform the development of a digital HIV care platform in Banda Aceh, Indonesia: Protocol for a multistakeholder focus group study (preprint)"
+  venue: JMIR Preprints
+  links:
+    - label: DOI
+      url: "https://doi.org/10.2196/preprints.117842"
 - section: Protocols and other works
   authors: "**Alidu, A.-G.**, Abubakar, D., Silva, A. R., & Jiang, Y."
   year: 2026
