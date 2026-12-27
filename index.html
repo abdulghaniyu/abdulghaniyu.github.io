@@ -1,0 +1,43 @@
+---
+layout: default
+title: About
+---
+<h1 class="page-title">About</h1>
+<div class="prose">
+  <p>I'm a PhD student at the University of Michigan School of Nursing and a Rackham Merit Fellow. My work sits between nursing informatics and global health equity. I use quantitative, qualitative and participatory methods to understand how patients with cancer access and engage with digital health.</p>
+  <p>Before Michigan, I trained and worked as a nurse in northern Ghana, and co-founded the BaoHope Foundation to support cancer awareness, screening and survivorship.</p>
+</div>
+
+<div class="skill-group interests">
+  <h3>Research interests</h3>
+  <ul>
+    {% for i in site.data.profile.interests %}
+    <li><i class="{{ i.icon }}" aria-hidden="true"></i>{{ i.name }}</li>
+    {% endfor %}
+  </ul>
+</div>
+
+<section class="block">
+  <h2>Research and technical skills</h2>
+  <div class="skills">
+    {% for g in site.data.skills %}
+    <div class="skill-group">
+      <h3>{{ g.group }}</h3>
+      <ul>
+        {% for s in g.items %}
+        <li><i class="{{ s.icon }}" aria-hidden="true"></i>{{ s.name }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="block">
+  <h2>Recent publications</h2>
+  <ol class="pubs">
+    {% assign recent = site.data.publications | where: "recent", true | sort: "rank" %}
+    {% for pub in recent %}{% include pub.html pub=pub %}{% endfor %}
+  </ol>
+  <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications and talks</a></p>
+</section>

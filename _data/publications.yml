@@ -1,0 +1,70 @@
+# section must be one of: Journal articles, Accepted (not yet published), Under review, Protocols and other works
+# Put ** around your own name to bold it. Order within a section is the order shown.
+# recent: true plus rank: 1, 2, 3... puts an entry on the About page in that order.
+# status: shows a small tag after the entry.
+- section: Journal articles
+  authors: "Kantabanlang, Y., Ren, S., Hwang, M., Yang, R., **Alidu, A.-G.**, & Jiang, Y."
+  year: 2026
+  title: "Digital divide among U.S. adults with and without cancer: Prevalence and associated factors"
+  venue: Journal of Cancer Education
+  recent: true
+  rank: 1
+  links:
+    - label: DOI
+      url: "https://doi.org/10.1007/s13187-026-02979-x"
+- section: Journal articles
+  authors: "Darko, G., Nuako, E., Anokye, G. A., **Alidu, A.-G.**, Yar, D. D., Badii, V. S., & Dwumfour-Asare, B."
+  year: 2026
+  title: "Health belief model constructs as predictors of modern contraceptive use among reproductive-aged women in Ghana: A facility-based cross-sectional study"
+  venue: Health Science Reports
+  recent: true
+  rank: 4
+  links:
+    - label: DOI
+      url: "https://doi.org/10.1002/hsr2.73562"
+- section: Accepted (not yet published)
+  authors: "**Alidu, A.-G.**, Frank, C., Lim, S., Lee, Y., Warner, C., Gong, Y., & Jiang, Y."
+  title: "Onboarding patients with cancer to a medication and symptom self-tracking platform: Feasibility, usability, and anticipated engagement"
+  venue: AMIA 2027 Amplify Informatics Conference (student paper)
+  status: Accepted
+  recent: true
+  rank: 3
+- section: Under review
+  authors: "**Alidu, A.-G.**, Abubakar, D., Silva, A. R., & Jiang, Y."
+  title: "Equitable access to and engagement with digital health among patients with cancer: A scoping review of patient experience and needs"
+  venue: PLOS Digital Health
+- section: Under review
+  authors: "**Alidu, A.-G.**, Yinzooya, Y. M., Ajibta, J., Ramadan, H., & Salifu, D. A."
+  title: "Perceived cancer-related cognitive impairment and its association with depressive and anxiety symptoms among patients receiving chemotherapy in Ghana: A hospital-based cross-sectional study"
+  venue: JCO Global Oncology
+- section: Protocols and other works
+  authors: "Ladhania, R., **Alidu, A.-G.**, Smiley, H., Meutia, F., Wijaya, R., Pranata, A., Harapan, H., Ichsan, I., & Sharma, A."
+  year: 2026
+  title: "Community needs assessment to inform the development of a digital HIV care platform in Banda Aceh, Indonesia: Protocol for a multistakeholder focus group study (preprint)"
+  venue: JMIR Preprints
+  status: Preprint
+  recent: true
+  rank: 2
+  links:
+    - label: DOI
+      url: "https://doi.org/10.2196/preprints.117842"
+- section: Protocols and other works
+  authors: "**Alidu, A.-G.**, Abubakar, D., Silva, A. R., & Jiang, Y."
+  year: 2026
+  title: "Experiences and expressed needs of patients with cancer related to equitable access to and engagement with digital health: A scoping review protocol"
+  venue: OSF
+  links:
+    - label: DOI
+      url: "https://doi.org/10.17605/osf.io/mqyzp"
+- section: Protocols and other works
+  authors: "**Alidu, A.-G.**, Hwang, M., & Jiang, Y."
+  title: "Digital health technologies and services for immigrant adults across the cancer care continuum in the United States: A scoping review protocol"
+  status: In preparation
+- section: Protocols and other works
+  authors: "**Alidu, A.-G.**"
+  year: 2023
+  title: "Patient and family care study: A nursing process approach"
+  venue: Academia.edu
+  links:
+    - label: Read
+      url: "https://www.academia.edu/110121492/Patient_and_Family_Care_Study_A_Nursing_Process_Approach"

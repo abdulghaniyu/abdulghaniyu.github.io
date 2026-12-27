@@ -1,0 +1,54 @@
+# Everything in the left sidebar comes from this file.
+# To hide a link, leave its url as "".
+name: Abdul-Ghaniyu Alidu
+credentials: BSN, RN
+title: PhD Student in Nursing
+affiliation: University of Michigan School of Nursing
+fellowship: Rackham Merit Fellow
+location: Ann Arbor, Michigan
+email: abdulg@umich.edu
+
+# Upload your photo as assets/img/profile.jpg, then change this line to /assets/img/profile.jpg
+photo: /assets/img/profile.jpg?v=2
+
+# Upload your CV as assets/files/cv.pdf
+cv: /assets/files/cv.pdf
+
+links:
+  - label: ORCID
+    icon: fa-brands fa-orcid
+    url: "https://orcid.org/0009-0006-6832-8418"
+  - label: Google Scholar
+    icon: fa-brands fa-google-scholar
+    url: ""
+  - label: LinkedIn
+    icon: fa-brands fa-linkedin
+    url: "https://www.linkedin.com/in/alidu"
+  - label: GitHub
+    icon: fa-brands fa-github
+    url: ""
+  - label: OSF
+    icon: fa-solid fa-flask
+    url: ""
+  - label: BaoHope Foundation
+    icon: fa-solid fa-ribbon
+    url: "https://www.linkedin.com/company/baohope"
+
+interests:
+  - name: Digital health equity
+    icon: fa-solid fa-scale-balanced
+  - name: Nursing informatics
+    icon: fa-solid fa-laptop-medical
+  - name: Global health equity
+    icon: fa-solid fa-earth-africa
+  - name: Participatory and mixed methods
+    icon: fa-solid fa-handshake
+  - name: Cancer symptom management
+    icon: fa-solid fa-notes-medical
+
+# Shown in the right sidebar under "Currently"
+currently:
+  - Revising the onboarding study for an oral presentation at AMIA 2027 Amplify in Atlanta (April 2027)
+  - Screening studies for a scoping review of digital health for immigrant adults across the cancer care continuum, as preliminary work for my dissertation
+  - Studying perceived cancer-related cognitive impairment in patients receiving chemotherapy at Tamale Teaching Hospital
+  - Co-designing a digital HIV care platform in Banda Aceh, Indonesia, with the TABRIE-BRIGHT team
